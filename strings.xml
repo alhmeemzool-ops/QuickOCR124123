@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Quick OCR</string>
+    <string name="accessibility_desc">يهز الجهاز هزتين قويتين لفتح الكاميرا، يقرأ الأرقام فقط، ثم يحاول لصق الرقم في الخانة المحددة</string>
+</resources>
